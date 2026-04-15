@@ -1,0 +1,273 @@
+.tech-stack-popup {
+  max-width: 1200px;
+}
+
+.stacks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  border-bottom: 2px solid #000000;
+}
+
+.stack-card {
+  background: #ffffff;
+  border: 2px solid #000000;
+  padding: 25px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  box-shadow: 4px 4px 0px #000000;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.stack-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000000;
+}
+
+.stack-card.selected {
+  background: #000000;
+  color: #ffffff;
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.stack-card.recommended {
+  border: 3px solid #000000;
+}
+
+.recommendation-reason {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 8px 10px;
+  background: #f8f8f8;
+  border: 2px solid #000000;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.stack-card.selected .recommendation-reason {
+  background: #ffffff;
+  color: #000000;
+}
+
+.stack-card h3 {
+  font-size: 18px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.use-case {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.stack-card.selected .use-case {
+  color: #ffffff;
+}
+
+.tech-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tech-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  background: #f8f8f8;
+  border: 1px solid #000000;
+  font-size: 11px;
+}
+
+.stack-card.selected .tech-item {
+  background: #ffffff;
+  color: #000000;
+}
+
+.tech-item strong {
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.version {
+  font-weight: 700;
+  color: #666;
+}
+
+.stack-card.selected .version {
+  color: #000000;
+}
+
+.stack-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background: #000000;
+  color: #ffffff;
+  padding: 6px 10px;
+  font-size: 10px;
+  font-weight: 900;
+  text-transform: uppercase;
+  border: 2px solid #000000;
+}
+
+.stack-card.selected .badge {
+  background: #ffffff;
+  color: #000000;
+}
+
+.cost {
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+  padding: 10px;
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  text-align: center;
+}
+
+.stack-card.selected .cost {
+  background: #ffffff;
+  color: #000000;
+}
+
+.trending-section {
+  padding: 30px;
+  border-bottom: 2px solid #000000;
+}
+
+.trending-section h3 {
+  font-size: 18px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.trending-item {
+  background: #ffffff;
+  border: 2px solid #000000;
+  padding: 15px;
+  box-shadow: 4px 4px 0px #000000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trending-item strong {
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.category {
+  font-size: 11px;
+  font-weight: 700;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.stars {
+  font-size: 10px;
+  font-weight: 900;
+  background: #000000;
+  color: #ffffff;
+  padding: 4px 8px;
+  border: 2px solid #000000;
+  display: inline-block;
+  width: fit-content;
+}
+
+.pdf-upload-section {
+  padding: 30px;
+  background: #f8f8f8;
+  border-bottom: 2px solid #000000;
+}
+
+.pdf-upload-section h3 {
+  font-size: 18px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.upload-hint {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.pdf-input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #000000;
+  background: #ffffff;
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.selected-files {
+  margin-top: 15px;
+  padding: 15px;
+  background: #ffffff;
+  border: 2px solid #000000;
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.selected-files strong {
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.selected-files ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.selected-files li {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 8px 10px;
+  background: #f8f8f8;
+  border: 1px solid #000000;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  .stacks-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .trending-grid {
+    grid-template-columns: 1fr;
+  }
+}

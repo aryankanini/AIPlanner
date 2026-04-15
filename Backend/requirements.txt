@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+groq
+pydantic
+networkx
+google-adk
+requests
+python-multipart
+PyPDF2
+python-docx
